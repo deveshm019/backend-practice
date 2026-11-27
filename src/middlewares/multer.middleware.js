@@ -1,5 +1,6 @@
 import multer from "multer";
 
+//Multer setup for file storage
 const storage = multer.diskStorage({
   destination: function (req, file, cb) {
     cb(null, "./public/temp");
